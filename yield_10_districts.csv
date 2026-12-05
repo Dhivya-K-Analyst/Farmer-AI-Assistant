@@ -1,0 +1,51 @@
+report_year,crop,group,measure,season_or_split,unit,district_code,district,value,printed_page
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,18.0,Salem,4151.0,291
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,3.0,Coimbatore,3469.0,291
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,7.0,Erode,4018.0,291
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,27.0,Tiruchirappalli,3829.0,291
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,20.0,Thanjavur,3176.0,291
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,25.0,Tiruvarur,3153.0,291
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,13.0,Nagapattinam,2611.0,291
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,12.0,Madurai,3286.0,291
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,6.0,Dindigul,3408.0,291
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,17.0,Ramanathapuram,1966.0,291
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,18.0,Salem,2704.0,292
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,3.0,Coimbatore,2427.0,292
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,7.0,Erode,2274.0,292
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,27.0,Tiruchirappalli,2367.0,292
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,20.0,Thanjavur,2652.0,292
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,25.0,Tiruvarur,0.0,292
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,13.0,Nagapattinam,0.0,292
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,12.0,Madurai,2274.0,292
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,6.0,Dindigul,1435.0,292
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,17.0,Ramanathapuram,1264.0,292
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,18.0,Salem,8010.0,293
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,3.0,Coimbatore,5288.0,293
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,7.0,Erode,8244.0,293
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,27.0,Tiruchirappalli,5534.0,293
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,20.0,Thanjavur,5546.0,293
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,25.0,Tiruvarur,5084.0,293
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,13.0,Nagapattinam,5923.0,293
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,12.0,Madurai,4692.0,293
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,6.0,Dindigul,6618.0,293
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,17.0,Ramanathapuram,5104.0,293
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,18.0,Salem,2171.0,301
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,3.0,Coimbatore,2646.0,301
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,7.0,Erode,1946.0,301
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,27.0,Tiruchirappalli,2561.0,301
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,20.0,Thanjavur,3237.0,301
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,25.0,Tiruvarur,4009.0,301
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,13.0,Nagapattinam,3202.0,301
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,12.0,Madurai,2508.0,301
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,6.0,Dindigul,3011.0,301
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,17.0,Ramanathapuram,1543.0,301
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,18.0,Salem,91.0,296
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,3.0,Coimbatore,101.0,296
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,7.0,Erode,113.0,296
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,27.0,Tiruchirappalli,92.0,296
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,20.0,Thanjavur,81.0,296
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,25.0,Tiruvarur,101.0,296
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,13.0,Nagapattinam,108.0,296
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,12.0,Madurai,101.0,296
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,6.0,Dindigul,71.0,296
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,17.0,Ramanathapuram,102.0,296

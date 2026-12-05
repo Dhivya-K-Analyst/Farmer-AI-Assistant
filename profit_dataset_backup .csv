@@ -1,0 +1,6 @@
+crop,season,N,P,K,temperature,humidity,ph,rainfall,land_area_acres,investment_per_acre,market_price_per_kg,yield_per_acre_kg
+Rice,Kharif,,,,,,,,1,34836,24.41,1336
+Maize,Kharif,,,,,,,,1,32210,24.10,2427
+Groundnut,Kharif,,,,,,,,1,,75.17,987
+Sugarcane,Annual,,,,,,,,1,,,41278
+Pearl Millet,Kharif,,,,,,,,1,,,939

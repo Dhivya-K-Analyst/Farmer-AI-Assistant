@@ -1,0 +1,51 @@
+report_year,crop,group,measure,season_or_split,unit,district_code,district,value,printed_page,yield_per_acre_kg,investment_per_acre,market_price_per_kg,data_year,source_crop,original_price_per_quintal,price_basis,data_source,investment_per_acre_cost,data_year_cost,cost_source
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,18.0,Salem,4151.0,291,1679.8526941988223,,,2023-24,Paddy,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,34831.75,2020-21,TNAU
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,3.0,Coimbatore,3469.0,291,1403.8566601242387,,22.52,2023-24,Paddy,2252.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,34831.75,2020-21,TNAU
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,7.0,Erode,4018.0,291,1626.029420691609,,22.52,2023-24,Paddy,2252.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,34831.75,2020-21,TNAU
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,27.0,Tiruchirappalli,3829.0,291,1549.5437162339897,,,2023-24,Paddy,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,34831.75,2020-21,TNAU
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,20.0,Thanjavur,3176.0,291,1285.2835839015804,,,2023-24,Paddy,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,34831.75,2020-21,TNAU
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,25.0,Tiruvarur,3153.0,291,1275.975799761235,,,2023-24,Paddy,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,34831.75,2020-21,TNAU
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,13.0,Nagapattinam,2611.0,291,1056.6358430626656,,23.17,2023-24,Paddy,2317.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,34831.75,2020-21,TNAU
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,12.0,Madurai,3286.0,291,1329.7990732684486,,24.84,2023-24,Paddy,2484.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,34831.75,2020-21,TNAU
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,6.0,Dindigul,3408.0,291,1379.1707978389754,,29.0,2023-24,Paddy,2900.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,34831.75,2020-21,TNAU
+2024-25,Rice,Cereals,yield,All seasons,kg / ha,17.0,Ramanathapuram,1966.0,291,795.6132008660286,,,2023-24,Paddy,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,34831.75,2020-21,TNAU
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,18.0,Salem,2704.0,292,1094.271665891018,,,,,,,,,,
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,3.0,Coimbatore,2427.0,292,982.1735699399042,,,,,,,,,,
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,7.0,Erode,2274.0,292,920.25657109326,,,,,,,,,,
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,27.0,Tiruchirappalli,2367.0,292,957.8923939216124,,,,,,,,,,
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,20.0,Thanjavur,2652.0,292,1073.2279800084984,,,,,,,,,,
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,25.0,Tiruvarur,0.0,292,0.0,,,,,,,,,,
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,13.0,Nagapattinam,0.0,292,0.0,,,,,,,,,,
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,12.0,Madurai,2274.0,292,920.25657109326,,,,,,,,,,
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,6.0,Dindigul,1435.0,292,580.724793104146,,,,,,,,,,
+2024-25,Bajra,Cereals,yield,All seasons,kg / ha,17.0,Ramanathapuram,1264.0,292,511.5234414520143,,,,,,,,,,
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,18.0,Salem,8010.0,293,3241.536998441958,,,2023-24,Maize,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,32208.98,2020-21,TNAU
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,3.0,Coimbatore,5288.0,293,2139.9809797454523,,25.27,2023-24,Maize,2527.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,32208.98,2020-21,TNAU
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,7.0,Erode,8244.0,293,3336.233584913296,,34.02,2023-24,Maize,3402.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,32208.98,2020-21,TNAU
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,27.0,Tiruchirappalli,5534.0,293,2239.533801420449,,,2023-24,Maize,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,32208.98,2020-21,TNAU
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,20.0,Thanjavur,5546.0,293,2244.390036624108,,,2023-24,Maize,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,32208.98,2020-21,TNAU
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,25.0,Tiruvarur,5084.0,293,2057.42498128326,,,2023-24,Maize,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,32208.98,2020-21,TNAU
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,13.0,Nagapattinam,5923.0,293,2396.9567592723743,,,2023-24,Maize,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,32208.98,2020-21,TNAU
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,12.0,Madurai,4692.0,293,1898.78796463042,,26.96,2023-24,Maize,2696.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,32208.98,2020-21,TNAU
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,6.0,Dindigul,6618.0,293,2678.2137148175875,,23.15,2023-24,Maize,2315.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,32208.98,2020-21,TNAU
+2024-25,Maize,Cereals,yield,All seasons,kg / ha,17.0,Ramanathapuram,5104.0,293,2065.518706622691,,,2023-24,Maize,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,32208.98,2020-21,TNAU
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,18.0,Salem,2171.0,301,878.5738855951923,,,2023-24,Groundnut,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,33287.87,2020-21,TNAU
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,3.0,Coimbatore,2646.0,301,1070.7998624066693,,77.65,2023-24,Groundnut,7765.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,33287.87,2020-21,TNAU
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,7.0,Erode,1946.0,301,787.5194755265981,,89.87,2023-24,Groundnut,8987.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,33287.87,2020-21,TNAU
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,27.0,Tiruchirappalli,2561.0,301,1036.401529714089,,,2023-24,Groundnut,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,33287.87,2020-21,TNAU
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,20.0,Thanjavur,3237.0,301,1309.9694461868437,,,2023-24,Groundnut,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,33287.87,2020-21,TNAU
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,25.0,Tiruvarur,4009.0,301,1622.387244288865,,,2023-24,Groundnut,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,33287.87,2020-21,TNAU
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,13.0,Nagapattinam,3202.0,301,1295.80542684284,,68.0,2023-24,Groundnut,6800.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,33287.87,2020-21,TNAU
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,12.0,Madurai,2508.0,301,1014.953157564598,,89.32,2023-24,Groundnut,8932.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,33287.87,2020-21,TNAU
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,6.0,Dindigul,3011.0,301,1218.510349851278,,75.63,2023-24,Groundnut,7563.0,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,33287.87,2020-21,TNAU
+2024-25,Groundnut,Oilseeds,yield,All seasons,kg / ha,17.0,Ramanathapuram,1543.0,301,624.4309099370713,,,2023-24,Groundnut,,Farm Harvest Price,Government of India Farm Harvest Prices 2023-24,33287.87,2020-21,TNAU
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,18.0,Salem,91.0,296,36826.45029440926,,,,,,,,54131.64,2020-21,TNAU
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,3.0,Coimbatore,101.0,296,40873.31296412456,,,,,,,,54131.64,2020-21,TNAU
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,7.0,Erode,113.0,296,45729.54816778293,,,,,,,,54131.64,2020-21,TNAU
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,27.0,Tiruchirappalli,92.0,296,37231.13656138079,,,,,,,,54131.64,2020-21,TNAU
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,20.0,Thanjavur,81.0,296,32779.58762469396,,,,,,,,54131.64,2020-21,TNAU
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,25.0,Tiruvarur,101.0,296,40873.31296412456,,,,,,,,54131.64,2020-21,TNAU
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,13.0,Nagapattinam,108.0,296,43706.11683292528,,,,,,,,54131.64,2020-21,TNAU
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,12.0,Madurai,101.0,296,40873.31296412456,,,,,,,,54131.64,2020-21,TNAU
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,6.0,Dindigul,71.0,296,28732.72495497865,,,,,,,,54131.64,2020-21,TNAU
+2024-25,Sugarcane,Cash crops,yield,All seasons,tonnes / ha,17.0,Ramanathapuram,102.0,296,41277.999231096095,,,,,,,,54131.64,2020-21,TNAU

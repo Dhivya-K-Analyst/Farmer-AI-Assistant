@@ -233,6 +233,8 @@ selected_recommendation_district = st.selectbox(
     district_list,
     key="recommendation_district"
 )
+district_crops = pd.DataFrame()
+
 try:
     recommendation_file = (
         Path(__file__).resolve().parent
@@ -265,20 +267,6 @@ try:
 
 except Exception as e:
     st.error(f"District crop data error: {e}")
-    recommendation_file = (
-    Path(__file__).resolve().parent
-    / "data"
-    / "crops_by_district.csv"
-)
-
-recommendation_df = pd.read_csv(recommendation_file)
-
-district_crops = recommendation_df[
-    (recommendation_df["district"].str.lower() ==
-     selected_recommendation_district.lower()) &
-    (recommendation_df["measure"].str.lower() == "production") &
-    (recommendation_df["season_or_split"].str.lower() == "all seasons")
-]
 N = st.number_input(
     "Nitrogen (N)",
     min_value=0.0,
@@ -323,10 +311,14 @@ rainfall = st.number_input(
 
 
 
-if st.button("Recommend Crop / பயிர் பரிந்துரை"):
 
+if st.button("Recommend Crop / பயிர் பரிந்துரை"):
     try:
         model_path = BASE_DIR / "models" / "crop_model.pkl"
+
+        if not model_path.exists():
+            model_path = BASE_DIR / "crop_model.pkl"
+
         model = joblib.load(model_path)
 
         input_data = pd.DataFrame([{
@@ -356,16 +348,10 @@ if st.button("Recommend Crop / பயிர் பரிந்துரை"):
         )
 
         st.subheader("📊 District Crop Comparison")
-
-        st.write(
-            "Selected District:",
-            selected_recommendation_district
-        )
+        st.write("Selected District:", selected_recommendation_district)
 
         if recommended_crop.lower() in available_crops:
-            st.success(
-                "✅ Recommended crop is recorded in this district!"
-            )
+            st.success("✅ Recommended crop is recorded in this district!")
         else:
             st.warning(
                 "⚠️ Recommended crop is not found in this district's production dataset."
@@ -377,7 +363,8 @@ if st.button("Recommend Crop / பயிர் பரிந்துரை"):
     except Exception as e:
         st.error(f"Crop prediction error: {e}")
 
-st.divider()
+    st.divider()
+
 
 # --------------------------------
 # PROFIT CALCULATOR

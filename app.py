@@ -392,6 +392,10 @@ selected_crop = st.selectbox(
     key="profit_crop_select"
 )
 cost_file = BASE_DIR / "data" / "crop_cost_reference.csv"
+
+if not cost_file.exists():
+    cost_file = BASE_DIR / "crop_cost_reference.csv"
+
 cost_df = pd.read_csv(cost_file)
 
 crop_cost = cost_df[
@@ -412,6 +416,10 @@ acres = st.number_input(
 
 # MARKET PRICE
 price_file = BASE_DIR / "data" / "crop_cost_price.csv"
+
+if not price_file.exists():
+    price_file = BASE_DIR / "crop_cost_price.csv"
+
 price_df = pd.read_csv(price_file)
 
 crop_price_data = price_df[

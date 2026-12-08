@@ -830,3 +830,25 @@ try:
 
 except Exception as e:
     st.error(f"Dataset Error: {e}")
+    # 🎤 FARMER AI VOICE ASSISTANT
+st.divider()
+st.header("🎤 Farmer AI Voice Assistant")
+st.write("தமிழ் மற்றும் ஆங்கிலத்தில் விவசாயம் தொடர்பான உதவி பெறலாம்.")
+
+voice_language = st.selectbox(
+    "Choose Language / மொழியைத் தேர்வு செய்க",
+    ["Tamil", "English"],
+    key="voice_language"
+)
+
+farmer_question = st.text_input(
+    "Ask Farmer AI / உங்கள் கேள்வியை எழுதுங்கள்",
+    key="farmer_question"
+)
+
+if st.button("Ask Farmer AI"):
+    if farmer_question.strip():
+        st.info("Your question: " + farmer_question)
+        st.success("Voice Assistant section is ready!")
+    else:
+        st.warning("Please enter your question.")
